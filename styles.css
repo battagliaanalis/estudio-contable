@@ -1,0 +1,285 @@
+:root{
+--bg:#ffffff;
+--card:#f4f4f4;
+--text:#111;
+--muted:#555;
+--accent:#b80f0f;
+--radius:14px;
+--shadow:0 4px 18px rgba(0,0,0,0.12);
+font-family:Inter,system-ui;
+}
+
+
+body{margin:0;background:var(--bg);color:var(--text);}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+
+  margin-top: 90px; /* Ajusta si tu header es más alto o más bajo */
+}
+.container{max-width:1100px;margin:auto;padding:0 1rem;}
+
+
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.2rem 0;
+    border-bottom: 1px solid #ddd;
+    background: #ffffff; /* blanco sólido */
+    z-index: 9999;
+}
+.header-inner{display:flex;justify-content:space-between;align-items:center;}
+
+
+.logo-area{display:flex;align-items:center;gap:1.2rem;}
+.logo-flor{height:65px;width:auto;}
+.logo-text h1{font-family:'Oswald';font-size:2rem;margin:0;font-weight:600;}
+.logo-text h2{font-family:'Oswald';font-size:0.95rem;margin:0;margin-top:4px;font-weight:300;color:#444;}
+
+
+.nav{display:flex;gap:1rem;}
+.nav a{text-decoration:none;color:var(--text);font-weight:600;}
+.nav a:hover{opacity:.6;}
+
+
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;}
+.hamburger span{width:28px;height:3px;background:var(--text);}
+
+
+.hero{padding:4rem 0;background:#f7f7f7;}
+.hero-inner{background:#fff;padding:3rem;border-radius:var(--radius);box-shadow:var(--shadow);text-align:center;}
+.lead{color:var(--muted);margin-bottom:1.5rem;}
+.btn-primary{background:var(--accent);color:#fff;border:none;padding:.8rem 1.4rem;border-radius:var(--radius);text-decoration:none;display:inline-block;}
+.btn-primary:hover{background:#8f0c0c;text-decoration:none;}
+
+
+.section{padding:3rem 0;}
+.section-title{text-align:center;margin-bottom:2rem;}
+
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;}
+.card{background:var(--card);padding:1.8rem;border-radius:var(--radius);box-shadow:var(--shadow);}
+.card:hover{transform:translateY(-5px);}
+
+
+.nosotros-box{display:flex;gap:2rem;align-items:center;flex-wrap:wrap;}
+.team-img{width:280px;border-radius:var(--radius);box-shadow:var(--shadow);}
+
+
+.contact-inner{display:flex;gap:2rem;justify-content:space-between;flex-wrap:wrap;}
+.contact-form{display:grid;gap:1rem;flex:1;max-width:420px;}
+.contact-form input,.contact-form textarea{padding:0.9rem;border:1px solid #ccc;border-radius:var(--radius);}
+
+
+.site-footer{text-align:center;padding:2rem 0;color:var(--muted);border-top:1px solid #ddd;}
+
+
+@media(max-width:768px){
+.hamburger{display:flex;}
+.nav{display:none;position:absolute;top:80px;right:20px;background:#fff;padding:1rem;border-radius:var(--radius);box-shadow:var(--shadow);flex-direction:column;}
+.nav.active{display:flex;}
+.team-img{width:100%;}
+}
+.section-background {
+  position: relative;
+  overflow: hidden;
+}
+
+    /* ======== ASESORAMIENTO PROFESIONAL ======== */
+
+.asesoramiento-section {
+    padding: 4rem 2rem;
+    position: relative;
+    overflow: hidden;
+    background: #8f0c0c; /* rojo apagado del logo */
+    color: #fff;
+}
+
+/* Franja decorativa lateral (OPCIONAL) */
+.asesoramiento-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 100%;
+    background: #ffffff33; /* blanco suave translúcido */
+    border-radius: 0 6px 6px 0;
+}
+
+.asesoramiento-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.asesoramiento-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+.asesoramiento-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #f8f8f8;
+}
+
+/* Botón */
+.btn-asesoramiento {
+    display: inline-block;
+    background: #ffffff;
+    color: #8f0c0c;
+    padding: 0.8rem 1.4rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;   /* sin subrayado */
+    transition: all .3s ease;
+}
+
+.btn-asesoramiento:hover {
+    background: #e3e3e3;
+}
+/* Solo cambiar la tipografía del título de Asesoramiento */
+#asesoramiento h2 {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 2.3rem;
+    font-weight: 600;
+}
+
+.nosotros-section {
+    position: relative;
+    padding: 4rem 0;
+    color: #111;
+    overflow: hidden;
+}
+
+.nosotros-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: url("images/edificio.jpg") center/cover no-repeat;
+
+    /* AJUSTES PARA QUE SE VEA MÁS */
+    opacity: 0.35;           /* Subido de 0.18 → más visible */
+    filter: grayscale(20%);  /* Menos gris → más real */
+    z-index: 1;
+}
+
+.nosotros-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.nosotros-box p {
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+}
+* FONDO ÚNICO PARA NOSOTROS + SERVICIOS */
+.fondo-doble {
+    background: url("images/edificio.jpg") center top / cover no-repeat;
+    background-attachment: fixed; /* efecto más limpio, opcional */
+}
+
+/* ambas secciones toman el fondo */
+.fondo-doble .nosotros-section,
+.fondo-doble .servicios-section {
+    position: relative;
+    padding: 4rem 0;
+}
+
+/* Capa para mejorar legibilidad del texto */
+.fondo-doble .nosotros-section::before,
+.fondo-doble .servicios-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.6);  /* aclara para que se lea bien */
+    backdrop-filter: brightness(1.1);
+    z-index: 1;
+}
+
+.fondo-doble .container {
+    position: relative;
+    z-index: 2; /* texto por encima del velo */
+}
+.section-title {
+    font-family: 'Oswald', sans-serif !important;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.section-title {
+    text-transform: uppercase;
+}
+
+/* Animación de entrada solo una vez */
+.asesoramiento-content h2 {
+    display: inline-block;
+    opacity: 0;
+    transform: scale(0.95);
+    animation: entradaTitulo 1.2s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes entradaTitulo {
+    0% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.frase-asesoramiento {
+    font-family: 'Lato', sans-serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 1.8rem;
+    line-height: 1.6;
+}
+
+.nosotros-list {
+    list-style: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.nosotros-list li {
+    font-size: 1.15rem;
+    color: #333;
+    margin-bottom: 14px;
+    padding-left: 32px;
+    position: relative;
+    line-height: 1.5;
+}
+
+/* CHECK rojo elegante */
+.nosotros-list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.3rem;
+    color: #a00000; /* rojo apagado que combina con el logo */
+    font-weight: 600;
+}
+
+

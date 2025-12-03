@@ -1,0 +1,204 @@
+:root{
+  --bg:#ffffff;
+  --card:#f4f4f4;
+  --text:#111;
+  --muted:#555;
+  --accent:#000;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(0,0,0,0.12);
+  font-family:Inter,system-ui;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:0 1rem;
+}
+
+/* Header */
+.site-header{
+  padding:1.2rem 0;
+  border-bottom:1px solid #ddd;
+  backdrop-filter:blur(6px);
+}
+
+.header-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  height:55px;
+}
+
+.nav{
+  display:flex;
+  gap:1rem;
+}
+
+.nav a{
+  text-decoration:none;
+  color:var(--text);
+  font-weight:600;
+  transition:opacity .2s;
+}
+.nav a:hover{
+  opacity:.6;
+}
+
+/* Hamburger */
+.hamburger{
+  display:none;
+  flex-direction:column;
+  gap:5px;
+  cursor:pointer;
+}
+.hamburger span{
+  width:28px;
+  height:3px;
+  background:var(--text);
+  border-radius:3px;
+}
+
+/* Hero */
+.hero{
+  padding:4rem 0;
+  background:#f7f7f7;
+}
+.hero-inner{
+  background:#fff;
+  padding:3rem;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  text-align:center;
+  animation:fadeIn .6s ease;
+}
+.lead{
+  color:var(--muted);
+  margin-bottom:1.5rem;
+}
+
+.btn-primary{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:.8rem 1.4rem;
+  border-radius:var(--radius);
+  cursor:pointer;
+  transition:background .2s;
+}
+.btn-primary:hover{
+  background:#333;
+}
+
+/* Cards */
+.section{
+  padding:3rem 0;
+}
+.section-title{
+  text-align:center;
+  margin-bottom:2rem;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.5rem;
+}
+.card{
+  background:var(--card);
+  padding:1.8rem;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  transition:transform .3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* Nosotros */
+.nosotros-box{
+  display:flex;
+  gap:2rem;
+  align-items:center;
+  flex-wrap:wrap;
+}
+.team-img{
+  width:280px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+/* Contacto */
+.contact-inner{
+  display:flex;
+  gap:2rem;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.contact-form{
+  display:grid;
+  gap:1rem;
+  flex:1;
+  max-width:420px;
+}
+.contact-form input,
+.contact-form textarea{
+  padding:0.9rem;
+  border:1px solid #ccc;
+  border-radius:var(--radius);
+  font:inherit;
+}
+
+/* Footer */
+.site-footer{
+  text-align:center;
+  padding:2rem 0;
+  color:var(--muted);
+  border-top:1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width:768px){
+  .hamburger{
+    display:flex;
+  }
+  .nav{
+    display:none;
+    position:absolute;
+    top:80px;
+    right:20px;
+    background:#fff;
+    padding:1rem;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    flex-direction:column;
+  }
+  .nav.active{
+    display:flex;
+  }
+  .header-inner{
+    position:relative;
+  }
+  .team-img{
+    width:100%;
+  }
+  .hero-inner{
+    padding:2rem;
+  }
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(10px);}
+  to{opacity:1; transform:translateY(0);}
+}
