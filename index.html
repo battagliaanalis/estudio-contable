@@ -10,13 +10,53 @@
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=99">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+  
+
+
+
 
 
 
   <!-- CSS EXTERNO -->
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+...
+<!-- Botón subir -->
+<a href="#" class="btn-subir" id="btnSubir">↑</a>
+
+<script>
+  const btn = document.getElementById("btnSubir");
+
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+      btn.classList.add("visible");
+    } else {
+      btn.classList.remove("visible");
+    }
+  });
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll(".section-anim");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+            }
+        });
+    }, { threshold: 0.2 });
+
+    sections.forEach(sec => observer.observe(sec));
+});
+</script>
+
+
+</body>
+
   <header class="site-header">
     <div class="container header-inner">
       <div class="logo-area">
@@ -49,34 +89,86 @@
       <section id="home" class="hero section-background">
     </div>
   </section>-->
-  <section id="asesoramiento" class="asesoramiento-section">
-    <div class="asesoramiento-wrapper">
+<section id="asesoramiento" class="asesoramiento-section section-anim">
 
-        <div class="asesoramiento-content">
-            <h2>Asesoramiento Contable Profesional</h2>
-
-       <p class="frase-asesoramiento">
-    Brindamos soluciones claras, eficientes y personalizadas para tu empresa o emprendimiento.
-</p>
-            <a href="#contacto" class="btn-asesoramiento">Consultanos</a>
-        </div>
-
+    <div class="hero-container">
+    <div class="hero-box">
+        <h2 class="titulo-bebas asesoramiento-titulo">Asesoramiento Contable Profesional</h2>
+        <p>Brindamos soluciones claras, eficientes y personalizadas para tu empresa o emprendimiento.</p>
+        <a href="#contacto" class="btn-asesoramiento">Consultanos</a>
     </div>
+  </div>
+  
 </section>
 
- <section class="section" id="servicios">
-    <div class="container">
-      <h2 class="section-title">Nuestros Servicios</h2>
-      <div class="grid">
-        <div class="card"><h3>Contabilidad General</h3><p>Armado de balances, estados contables, informes financieros y auditoría.</p></div>
-        <div class="card"><h3>Sindicatura Concursal</h3><p>Actuación como síndico en procesos concursales, asesoramiento legal-contable.</p></div>
-        <div class="card"><h3>Consultoría Societaria</h3><p>Constitución de sociedades, trámites en IGJ, rúbrica de libros y más.</p></div>
-        <div class="card"><h3>Asesoramiento Impositivo</h3><p>Liquidación de impuestos, planificación fiscal y trámites ante ARCA, API, ARBA y otros organismos.</p></div>
-        <div class="card"><h3>Gestión Laboral</h3><p>Liquidación de sueldos, cargas sociales, ART y asesoramiento en inspecciones.</p></div>
-      </div>
-    </div>
-  </section>
+</section>
 
+
+<!-- SECCIÓN PRESENTACIÓN -->
+<div class="recuadro-con-imagen section-anim">
+    <div class="contenido section-anim">
+        <h2>Bozzi & Co.: Evolución, Integración y Visión Estratégica.</h2>
+
+        <p>Desde nuestra fundación en 1980 como Estudio Contable, en Bozzi & Co. hemos evolucionado junto a nuestros clientes, transformando la asesoría contable tradicional en un servicio integral de Ciencias Económicas.</p>
+
+        <p>Inicialmente centrados en la economía, la comprensión de que las finanzas son cruciales para el éxito nos impulsó a una profunda especialización, incluyendo Maestrías y estudios complementarios en el área.</p>
+
+        <p>Hoy, nuestro foco estratégico se amplía para asegurar que sus procesos administrativos no solo se correlacionen con la velocidad de la información y la evolución social, sino que también actúen como motores de mejora continua.</p>
+
+        <p>Este enfoque se sustenta en un Equipo Interdisciplinario cuya acción permanente (tanto interna como con profesionales externos) es clave para la resolución integral de problemas, desde complejas estructuras societarias hasta el abordaje global de sus desafíos y proyectos a nivel nacional.</p>
+
+        <p><strong>Alfredo Bozzi — Contador Público (Mat. 6163)</strong></p>
+    </div>
+</div>
+
+
+
+
+<section class="section section-anim" id="servicios">
+    
+  <div class="container">
+    <h2 class="section-title">Nuestros Servicios</h2>
+
+    <div class="grid grid-3">
+
+      <div class="card">
+        <i class="fa-solid fa-file-circle-check icon-servicio"></i>
+        <h3>AUDITORÍA Y CONTABILIDAD</h3>
+        <p>Servicio de auditoría</p>
+        <p>Contabilidades - Procesamientos informáticos</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-chart-line icon-servicio"></i>
+        <h3>ADMINISTRACIÓN DE GESTIÓN - COSTOS - EVALUACIONES FINANCIERAS</h3>
+        <p>Consultoría de procesos administrativos en la empresa</p>
+        <p>Herramental para costos de procesos</p>
+        <p>Indicadores financieros de gestión</p>
+        <p>Cargas financieras</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-building icon-servicio"></i>
+        <h3>DEPARTAMENTO SOCIEDADES Y VEHÍCULOS FINANCIEROS</h3>
+        <p>Constitución de sociedades, Fideicomisos, UT, Joint-Ventures y contratos asociativos</p>
+        <p>Regularizaciones, registraciones y reconducciones de todo tipo societario</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-calculator icon-servicio"></i>
+        <h3>DEPARTAMENTO FISCAL - LIQUIDACIONES TRIBUTARIAS</h3>
+        <p>Planificación fiscal - Liquidaciones de tributos Nacionales, Provinciales, Municipales - Inspecciones y recursos</p>
+        <p>Dictámenes tributarios</p>
+      </div>
+            <div class="card">
+        <i class="fa-solid fa-calculator icon-servicio"></i>
+        <h3>GESTION LABORAL</h3>
+        <p>Liquidación de sueldos, cargas sociales, ART y asesoramiento en inspecciones.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
 
   <!--<section class="section" id="nosotros">
     <div class="container">
@@ -91,26 +183,26 @@
       </div>
     </div>
   </section>-->
-  <section id="nosotros" class="nosotros-section">
+  <section id="nosotros" class="nosotros-section section-anim">
     <div class="container">
         <h2 class="section-title">SOBRE EL ESTUDIO</h2>
         <div class="nosotros-box">
             <p>
-                Más de 25 años de experiencia brindando soluciones contables, impositivas y societarias para empresas, profesionales y emprendedores. 
+                Más de 45 años de experiencia brindando soluciones contables, impositivas y societarias para empresas, profesionales y emprendedores. 
                 Nuestro compromiso es ofrecer un servicio profesional, cercano y 
                 actualizado permanentemente.
             </p>
             <ul class="nosotros-list">
-            <li><strong>Con mas de 25 años de trayectoria</strong></li>
-            <li><strong>Atencion directa en Rosario y online a cualquier parte del pais.</strong></li>
-            <li><strong>Matrícula 11.469.</strong></li>
+            <li><strong> Enfoque personalizado</strong></li>
+            <li><strong>Atencion directa en Rosario y online en cualquiera parte del pais</strong></li>
+            <li><strong>Amplia experiencia</strong></li>
         </ul>
         </div>
     </div>
 
 </section>
 
-  <section class="section" id="contacto">
+ <section class="section section-anim" id="contacto">
     <div class="container contact-inner">
       <div class="contact-info">
         <h2 class="section-title">Contacto</h2>
@@ -148,5 +240,8 @@
     const nav = document.getElementById('nav');
     hamburger.addEventListener('click', () => nav.classList.toggle('active'));
   </script>
+
 </body>
 </html>
+
+
