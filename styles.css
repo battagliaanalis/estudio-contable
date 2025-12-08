@@ -92,7 +92,7 @@ body{
     /* ======== ASESORAMIENTO PROFESIONAL ======== */
 
 .asesoramiento-section {
-    padding: 4rem 2rem;
+    padding: 4rem 10rem;
     position: relative;
     overflow: hidden;
     background: #8f0c0c; /* rojo apagado del logo */
@@ -112,7 +112,7 @@ body{
 }
 
 .asesoramiento-wrapper {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
     position: relative;
     z-index: 2;
@@ -281,5 +281,274 @@ body{
     color: #a00000; /* rojo apagado que combina con el logo */
     font-weight: 600;
 }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* IMPORTA UNA FUENTE MANUSCRITA DE GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600&display=swap');
+
+
+
+/* BOTÓN SUBIR */
+.btn-subir {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  width: 45px;
+  height: 45px;
+  background: #333;
+  color: white;
+  font-size: 26px;
+  text-align: center;
+  line-height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.btn-subir:hover {
+  background: #555;
+}
+
+/* mostrar cuando se hace scroll */
+.btn-subir.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+.asesoramiento-section {
+  padding-top: 12px !important;
+  padding-bottom: 18px !important;
+}
+.icon-servicio {
+  font-size: 20px;     /* tamaño del ícono */
+  color: white;
+  background: #b30000;
+  width: 55px;         /* achica el círculo */
+  height: 55px;
+  line-height: 55px;
+  border-radius: 50%;
+  text-align: center;
+  margin: 0 auto 15px;
+}
+.card {
+  text-align: center; /* Centra TODO lo que está dentro del card */
+}
+
+/* CAJA DE PRESENTACIÓN */
+.presentacion-box {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 40px;
+  background: rgba(240, 240, 240, 0.6); /* fondo suave */
+  border: 2px solid #999; /* marco más visible */
+  border-radius: 12px;
+  backdrop-filter: blur(4px); /* efecto esfumado */
+}
+
+/* TEXTO MANUSCRITO */
+.manuscrita {
+  font-family: "Gill Sans Light", "Gill Sans MT", "Gill Sans", 
+               "Segoe UI Light", "Segoe UI", sans-serif;
+  font-weight: 200;
+  font-size: 1rem;
+  line-height: 1.2;
+  color: #333;
+  letter-spacing: 0.3px;
+  text-align: justify;
+}
+
+/* FIRMA */
+.firma-presentacion {
+  margin-top: 25px;
+  text-align: right;
+  font-family: "Gill Sans Light", sans-serif;
+  font-size: 1.4rem;
+  color: #444;
+}
+
+/* Caja roja más angosta */
+.caja-roja {
+    background: #8f0c0c;
+    max-width: 1000px;   /* ← AJUSTÁ ESTE VALOR PARA HACERLA MÁS ANGOSTA */
+    margin: 0 auto;     /* ← centra */
+    padding: 20px 40px; /* ← espacio interno */
+    border-radius: 10px; /* opcional */
+}
+.asesoramiento-section {
+  padding: 1px 0 !important;  /* ← 12px arriba/abajo — 0 a los lados */
+}
+/* ======== ASESORAMIENTO PROFESIONAL — CORREGIDO ======== */
+
+/* La sección YA NO GENERA EL FONDO NI EL GROSOR */
+.asesoramiento-section {
+    background: none !important;  /* elimina el fondo rojo grande */
+    padding: 12px 0 !important;   /* controla la altura real desde afuera */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Caja roja — AHORA SÍ controla el grosor */
+.caja-roja {
+    
+    background: rgba(179, 0, 0, 0.65); /* mismo rojo, pero 65% opacidad */
+    backdrop-filter: blur(2px);
+    max-width: 950px;          /* ancho de la caja roja */
+    margin: 0 auto;
+    padding: 22px 40px;        /* AJUSTÁ ESTO PARA DAR GROSOR */
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Contenido adentro */
+.asesoramiento-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.asesoramiento-content h2 {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+    color: #fff;
+}
+
+.frase-asesoramiento {
+    font-family: 'Lato', sans-serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #f0f0f0;
+    margin-bottom: 1.6rem;
+}
+
+/* Botón */
+.btn-asesoramiento {
+    display: inline-block;
+    background: #ffffff;
+    color: #8f0c0c;
+    padding: 0.8rem 1.4rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn-asesoramiento:hover {
+    background: #e4e4e4;
+}
+.recuadro-con-imagen {
+    position: relative;
+    background-image: url("images/gestiones3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 40px 30px;
+    border-radius: 12px;
+    color: white;
+    line-height: 1.6;
+    text-align: center; /* CENTRA EL TEXTO */
+    overflow: hidden;
+}
+
+.recuadro-con-imagen::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(3px);
+    z-index: 1;
+}
+
+/* Esto mantiene el texto centrado y con un ancho prolijo */
+.recuadro-con-imagen .contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;       /* igual que muchas secciones profesionales */
+    margin: 0 auto;         /* lo centra horizontalmente */
+}
+
+.hero-container {
+    max-width: 1200px;   /* MISMO ANCHO QUE LA SECCIÓN DE ABAJO */
+    margin: 0 auto;      /* CENTRADO */
+    padding: 0 20px;     /* un poco de aire lateral */
+}
+
+.hero-box {
+    
+    background: rgba(195, 6, 6, 0.7); /* bordo oscuro con transparencia */
+    backdrop-filter: blur(2px);
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+
+    padding: 35px 40px;  /* MÁS FINO QUE EL QUE TENÍAS */
+}
+.titulo-bebas {
+    font-family: 'Bebas Neue', sans-serif !important;
+    font-size: 30px !important;
+    line-height: 1;
+    font-weight: 400 !important;
+    color: #ffffff !important;
+    text-align: center;
+    letter-spacing: 1px;
+    display: block;
+}
+.card:hover {
+    background: rgba(195, 6, 6, 0.7); /* bordó oscuro con transparencia */
+    color: #fff;
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+.card:hover .icon-servicio {
+    color: #fff;
+}
+.card {
+    border: 1px solid transparent;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    border-color: rgba(140, 0, 0, 0.85);
+}
+.asesoramiento-section h2 {
+    font-family: 'Bebas Neue', sans-serif !important;
+    letter-spacing: 1px;
+    font-weight: 400;
+    color: #fff; /* mantiene tu color actual */
+    text-transform: uppercase;
+}
+
+/* ---- ANIMACIONES DE ENTRADA ---- */
+.section-anim {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.9s ease;
+}
+
+.section-anim.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Variantes extra (si querés usar): */
+.anim-left {
+    transform: translateX(-40px);
+}
+
+.anim-right {
+    transform: translateX(40px);
+}
+
 
 
